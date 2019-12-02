@@ -14,6 +14,6 @@ Placeholders from **PlaceholderAPI** must be formatted like "player_ping" or "%%
 
 Placeholders from **MVdWPlaceholderAPI** must be formatted like "{ping}" (using curly brackets)
 
-Note: If you don't specify the player(s), it will default to the player/executor.
+_Note: If you don't specify the player(s), it will default to the player/executor._
 
 If you have any questions, feel free to ask here or in the Skript Chat discord.
