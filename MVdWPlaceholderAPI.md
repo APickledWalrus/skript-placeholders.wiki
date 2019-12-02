@@ -1,1 +1,0 @@
-MVdWPlaceholderAPI Documentation
