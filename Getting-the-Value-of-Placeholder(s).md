@@ -10,7 +10,7 @@ send "Your Ping: %placeholder ""player_ping"" from player%" # PlaceholderAPI Exa
 send "Your Ping: %placeholder ""{ping}"" from player%" # MVdWPlaceholderAPI Example
 
 set {_pings::*} to placeholder "player_ping" and "{ping}" from all players 
-# You can also get the values of multiple placeholders or just one placeholder from multiple players.
+# You can also get the values of one or more placeholders from multiple players.
 # This example would add each player's ping to the list twice.
 ```
 
