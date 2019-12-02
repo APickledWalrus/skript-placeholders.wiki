@@ -1,5 +1,3 @@
-# Registering PlaceholderAPI Placeholders
-
 To register a placeholder, use the PlaceholderAPI Placeholder Request Event.
 ```
 [on] (placeholderapi|papi) [placeholder] request (with|for) [the] prefix %string%
