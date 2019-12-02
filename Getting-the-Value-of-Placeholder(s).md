@@ -1,5 +1,3 @@
-# Parsing Placeholders
-
 If you want to get the value of a placeholder, use the value of placeholder expression.
 This expressions parses placeholders for both PlaceholderAPI and MVdWPlaceholderAPI.
 ```
