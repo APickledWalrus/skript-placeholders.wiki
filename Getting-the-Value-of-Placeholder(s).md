@@ -11,6 +11,7 @@ send "Your Ping: %placeholder ""{ping}"" from player%" # MVdWPlaceholderAPI Exam
 ```
 
 Placeholders from **PlaceholderAPI** must be formatted like "player_ping" or "%%player_ping%%" (using no ends or using percent signs)
+
 Placeholders from **MVdWPlaceholderAPI** must be formatted like "{ping}" (using curly brackets)
 
 Note: If you don't specify the player(s), it will default to the player/executor.
