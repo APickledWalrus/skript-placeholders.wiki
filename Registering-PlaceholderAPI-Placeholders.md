@@ -28,7 +28,7 @@ set the result to "VALUE OF PLACEHOLDER"
 
 Let's say that we want to make a placeholder for the player's health, we could do:
 ```
-on placeholder request with prefix "skript":
+on papi placeholder request for the prefix "skript":
 	if the identifier is "health": # The placeholder would be skript_health
 		set the result to player's health
 ```
