@@ -1,6 +1,6 @@
 To register a placeholder, use the MVdW Placeholder Request Event.
 ```
-mvdw[ ](placeholderapi placeholder|placeholder) request (for|with) [the] placeholder %string%
+[on] mvdw[ ](placeholderapi placeholder|placeholder) request (for|with) [the] placeholder %string%
 ```
 
 Placeholders from MVdWPlaceholderAPI only have one part, so there is no need to check for any sort of identifier.
