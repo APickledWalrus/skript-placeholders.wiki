@@ -26,10 +26,10 @@ To set a result, you must use the PlaceholderAPI Placeholder Result Expression.
 set the result to "VALUE OF PLACEHOLDER"
 ```
 
-Let's say that we want to make a placeholder for the player's health, we could do:
+Let's say that we want to make a placeholder for the player's health. We could do:
 ```
-on papi placeholder request for the prefix "skript":
-	if the identifier is "health": # The placeholder would be skript_health
+on papi placeholder request for the prefix "custom":
+	if the identifier is "health": # The placeholder would be custom_health
 		set the result to player's health
 ```
 
