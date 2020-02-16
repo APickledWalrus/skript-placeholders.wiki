@@ -16,7 +16,7 @@ set the result to "VALUE OF PLACEHOLDER"
 
 Let's say that we want to make a placeholder for the player's health, we could do:
 ```
-on mvdw placeholder request for placeholder "skript_health": # The placeholder would be skript_health
+on mvdw placeholder request for placeholder "custom_health": # The placeholder would be custom_health
 	set the result to player's health
 ```
 
