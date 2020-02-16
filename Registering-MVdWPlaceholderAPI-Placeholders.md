@@ -14,7 +14,7 @@ It also possible to reset/clear the result by doing ``reset the result``.
 set the result to "VALUE OF PLACEHOLDER"
 ```
 
-Let's say that we want to make a placeholder for the player's health, we could do:
+Let's say that we want to make a placeholder for the player's health. We could do:
 ```
 on mvdw placeholder request for placeholder "custom_health": # The placeholder would be custom_health
 	set the result to player's health
