@@ -9,6 +9,15 @@ parse placeholder[s] %strings% [(for|as) %-players/offlineplayers%] [(1¦without
 send "Your Ping: %placeholder ""player_ping"" from player%" # PlaceholderAPI Example
 send "Your Ping: %placeholder ""{ping}"" from player%" # MVdWPlaceholderAPI Example
 
+*** NOTICE ***
+
+If you are on newer version of Skript (2.6 and later), you do NOT need to double your quotes within expressions within strings!
+For example, if you're on a newer version, you would just do:
+
+send "Your Ping: %placeholder "player_ping" from player%" # PlaceholderAPI Example
+
+*** NOTICE ***
+
 set {_pings::*} to placeholder "player_ping" and "{ping}" from all players 
 # You can also get the values of one or more placeholders from multiple players.
 # This example would add each player's ping to the list twice.
