@@ -1,5 +1,3 @@
-# Obtaining a Placeholder's Value
-
 skript-placeholders provides an expression to obtain the value of a placeholder from one or many players.
 
 There are two patterns that can be used:
