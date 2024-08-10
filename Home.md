@@ -17,4 +17,8 @@ If you have any suggestions for the wiki (or notice any issues), feel free to op
 Looking to use the values of placeholders in your scripts? \
 Visit this wiki page: https://github.com/APickledWalrus/skript-placeholders/wiki/Obtaining-a-Placeholder's-Value
 
+## Creating Custom Placeholders
+Looking to create custom placeholders that can be used in other plugins? \
+> Visit this wiki page: https://github.com/APickledWalrus/skript-placeholders/wiki/Creating-Custom-Placeholders
+
 
