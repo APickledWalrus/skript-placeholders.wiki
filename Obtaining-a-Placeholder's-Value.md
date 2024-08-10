@@ -1,11 +1,11 @@
-skript-placeholders provides an expression to obtain the value of a placeholder from one or many players.
+skript-placeholders provides an expression to obtain the value of a placeholder from one or more players.
 
 There are two patterns that can be used:
 ```applescript
 [the] [value of [the]] [relational] placeholder[s] [in] %strings% [(for|from|of) %-players/offlineplayers%]
 [relational] placeholder[s] %strings%'[s] value [(for|from|of) %-players/offlineplayers%]
 ```
-These patterns may look complicated, but this is what they boil down to:
+If you are unfamiliar with Skript patterns, these may not make much sense, but they can be easily simplified:
 ```applescript
 the value of the placeholder "<placeholder>" for <player>
 placeholder "<placeholder>"'s value for <player>
