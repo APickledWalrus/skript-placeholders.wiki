@@ -19,6 +19,6 @@ Visit this wiki page: https://github.com/APickledWalrus/skript-placeholders/wiki
 
 ## Creating Custom Placeholders
 Looking to create custom placeholders that can be used in other plugins? \
-> Visit this wiki page: https://github.com/APickledWalrus/skript-placeholders/wiki/Creating-Custom-Placeholders
+Visit this wiki page: https://github.com/APickledWalrus/skript-placeholders/wiki/Creating-Custom-Placeholders
 
 
