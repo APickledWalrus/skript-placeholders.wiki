@@ -24,11 +24,16 @@ We could make a short command in Skript that makes use of this placeholder.
 ```applescript
 command /hello:
   trigger:
+    # For MVDWPlaceholderAPI placeholders, the text must start and end with curly brackets ('{' and '})
+    # For example, instead of "skriptplaceholders_name" it would be "{skriptplaceholders_name}"
     set {_value} to the value of the placeholder "skriptplaceholders_name" for the player
     send "Hello, your name is %{_value}%" to the player
 ```
 When executing this command in game, we can see it prints the expected message: \
 ![image](https://github.com/APickledWalrus/skript-placeholders/assets/29044720/a47db3b3-7d70-48b6-bd36-04bc678ed7e9)
+
+> [!IMPORTANT]
+> At this time, the rest of this section does not apply for MVdWPlaceholderAPI placeholders.
 
 We can take this a step further though. The expression allows us to format entire strings of text containing placeholders.
 With this in mind, let us remake our `/hello` command.
