@@ -1,6 +1,3 @@
-> [!CAUTION]
-> This page is not yet complete, and further details will be added.
-
 skript-placeholders provides the ability to create custom placeholders that can be used with other plugins with placeholder support.
 
 ## About Custom Placeholders
@@ -80,3 +77,21 @@ The code above creates a simple placeholder, `skriptplaceholders_equality`, that
 ![image](https://github.com/user-attachments/assets/a5175220-a948-4a90-a62a-6d91f55aab01)
 
 ## Creating a Custom MVdWPlaceholderAPI Placeholder
+
+Unlike PlaceholderAPI, placeholders in MVdWPlaceholderAPI are not broken up into prefixes and identifiers. Additionally, they may not always contain an underscore.
+\
+To create a custom MVdWPlaceholderAPI placeholder, you must use the following structure pattern to declare the prefix:
+```applescript
+(mvdw[ ]placeholder[ ]api|mvdw) placeholder [with [the] name|named] %*string%
+```
+This pattern can be simply expressed as:
+```applescript
+mvdwplaceholderapi placeholder named <text>
+```
+\
+Using this structure and the expressions mentioned above, we can create a simple placeholder:
+```applescript
+mvdwplaceholderapi placeholder named "skriptplaceholders_hello": # The placeholder is 'skriptplaceholders_hello'
+  set the result to "Hello %player%!"
+```
+The code above creates a simple placeholder, `skriptplaceholders_hello`, that evaluates to a simple message: `Hello <player>!`.
