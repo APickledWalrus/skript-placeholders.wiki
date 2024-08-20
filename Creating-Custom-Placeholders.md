@@ -34,20 +34,25 @@ placeholderapi placeholder with the prefix <text>
 \
 Using this structure and the expressions mentioned above, we can create a simple placeholder:
 ```applescript
-placeholderapi placeholder with the prefix "skriptplaceholders": # The expansion in PAPI is 'skriptplaceholders'
+placeholderapi placeholder with the prefix "skriptplaceholders": # The prefix/expansion in PAPI is 'skriptplaceholders'
   if the identifier is "hello": # The placeholder is 'skriptplaceholders_hello'
     set the result to "Hello %player%!"
 ```
 The code above creates a simple placeholder, `skriptplaceholders_hello`, that evaluates to a simple message: `Hello <player>!`. In game, we can use the `papi` command to evaluate it: \
 ![image](https://github.com/user-attachments/assets/f68d9d8f-9d29-4fa5-aad2-316135fdd714)
 
+> [!TIP]
+> It is possible to have multiple placeholder structures for the same prefix.
+> The addon will check against each one until it is able to evaluate a result.
+
 ### Creating Relational Placeholders
+> [!IMPORTANT]
+> Relational placeholders **always** start with `rel`. For example, given a relational placeholder with the prefix `skriptplaceholders` and the identifier `equality`, the full placeholder is `rel_skriptplaceholders_equality`.
 
 It is also possible to create relational placeholders, which evaluate based on two player inputs. The pattern is almost identical:
 ```applescript
 (placeholder[ ]api|papi) relational placeholder (with|for) [the] prefix %*string%
 ````
-\
 This pattern can be simply expressed as:
 ```applescript
 placeholderapi relational placeholder with the prefix <text>
@@ -58,8 +63,9 @@ Additionally, when creating relational placeholders, there are two expressions a
 [the] first player
 [the] second player
 ```
-For relational placeholders, the players will **always** be online.
-\
+> [!NOTE]
+> For relational placeholders, the players will **always** be online.
+
 \
 Using this structure and these expressions, we can create a simple relational placeholder:
 ```applescript
